@@ -1,0 +1,31 @@
+export type ThemeMode = 'dark' | 'light';
+
+export const siteConfig = {
+  name: 'Anuj Lingwal',
+  monogram: 'AL',
+  title: 'Freelance Web Designer & Developer',
+  qualification: 'Master of Computer Applications (MCA Graduate)',
+  qualificationShort: 'MCA Graduate',
+  location: 'Dehradun, Uttarakhand, India',
+  locationShort: 'Dehradun, Uttarakhand',
+  email: 'anujlingwal1234@outlook.com',
+  linkedinUrl: 'https://www.linkedin.com/in/anuj-lingwal-x1010/',
+  linkedinHandle: 'linkedin.com/in/anuj-lingwal-x1010',
+  githubUrl: 'https://github.com/xAnujx34',
+  githubHandle: 'github.com/xAnujx34',
+  siteUrl: import.meta.env.VITE_SITE_URL || 'https://anujlingwal.netlify.app',
+  tagline: 'Professional Websites. Affordable Prices.',
+  availability: 'Available for freelance projects',
+  startingPrice: '₹1,499',
+  currency: 'INR',
+  defaultTheme: 'dark' as ThemeMode,
+  portraitUrl: '/assets/aistudio/me_new2_59d7acf3.png',
+  navLinks: [
+    { id: 'home', label: 'Home', href: '#home' },
+    { id: 'work', label: 'Work', href: '#work' },
+    { id: 'services', label: 'Services', href: '#services' },
+    { id: 'pricing', label: 'Pricing', href: '#pricing' },
+    { id: 'about', label: 'About', href: '#about' },
+    { id: 'contact', label: 'Contact', href: '#contact' },
+  ],
+} as const;

@@ -1,0 +1,1102 @@
+Act as a senior frontend developer, UI/UX engineer,
+technical SEO specialist, accessibility engineer
+and website performance optimization expert.
+Build my complete, production-ready personal
+freelance web design and development portfolio.
+Use the attached upgraded Google Stitch design
+as the primary visual reference.
+I will also provide:
+- My actual personal photograph.
+- Actual screenshots of my three portfolio projects.
+Preserve the supplied design's visual identity,
+typography, layout, spacing and component styling.
+Do not unnecessarily redesign the website.
+==================================================
+1. PROJECT OBJECTIVE
+==================================================
+Build a premium, modern, commercially focused
+portfolio that converts potential business owners
+into website development clients.
+This is NOT:
+- A job-seeking portfolio.
+- A traditional developer resume.
+- A fictional web development agency.
+- An AI tool demonstration.
+This is my real freelance business website.
+Target audience:
+Small and medium-sized businesses across India,
+including cafes, restaurants, gyms, hotels,
+homestays, professionals and startups.
+==================================================
+2. PERSONAL INFORMATION
+==================================================
+Full name: Anuj Lingwal
+Professional title:
+Freelance Web Designer & Developer
+Qualification:
+Master of Computer Applications (MCA Graduate)
+Location:
+Dehradun, Uttarakhand, India
+Professional email:
+anujlingwal1234@outlook.com
+LinkedIn:
+https://www.linkedin.com/in/anuj-lingwal-x1010/
+GitHub:
+https://github.com/xAnujx34
+Preferred website URL:
+https://anujlingwal.netlify.app/
+Tagline:
+Professional Websites. Affordable Prices.
+Availability:
+Available for freelance projects
+Website language: English
+Currency: INR
+Operate under my personal name.
+Do not invent an agency name, additional
+qualifications, professional experience,
+client testimonials or business achievements.
+IMPORTANT CONTACT RESTRICTIONS:
+- Do not display any phone number.
+- Do not request my phone number.
+- Do not add WhatsApp integration to my portfolio.
+- Do not add calling buttons.
+- Do not add Instagram links.
+- Do not add a resume download.
+- Do not request visitor phone numbers.
+My primary contact methods are email and the
+website enquiry form.
+==================================================
+3. TECHNOLOGY STACK
+==================================================
+Use:
+- React
+- TypeScript
+- Vite
+- Compiled Tailwind CSS
+- Lucide React icons
+- CSS variables for theme management
+- Lightweight CSS animations
+- Netlify Forms
+- Static frontend architecture
+The website must be fully deployable on Netlify.
+Do not require:
+- Gemini API keys.
+- Paid APIs.
+- Authentication.
+- Firebase.
+- Database services.
+- Express servers.
+- Unnecessary backend infrastructure.
+- AI chatbots.
+Do not use Tailwind CSS through a browser CDN.
+All dependencies must be production-compatible.
+==================================================
+4. DESIGN SYSTEM
+==================================================
+Preserve the upgraded Stitch design.
+DARK THEME:
+Primary background: #080D18
+Secondary background: #111827
+Elevated surface: #161F33
+Primary accent: #3B82F6
+Primary text: #F8FAFC
+Secondary text: #94A3B8
+Borders: #1E293B
+Success: #22C55E
+LIGHT THEME:
+Primary background: #F8FAFC
+Secondary background: #FFFFFF
+Primary text: #0F172A
+Secondary text: #475569
+Primary accent: #2563EB
+Borders: #E2E8F0
+Use accessible colour combinations for all text
+and interactive controls.
+TYPOGRAPHY:
+Headings: Space Grotesk
+Body: Inter
+Performance metrics and step numbers: Space Mono
+Optimize font loading and only load required
+weights and character sets.
+Use:
+- Consistent spacing.
+- Clear typography hierarchy.
+- Crisp borders.
+- Premium website previews.
+- Subtle blue accent lighting.
+- Generous whitespace.
+- Professional editorial layouts.
+Avoid:
+- Excessive glassmorphism.
+- Generic AI-generated card layouts.
+- Heavy gradients.
+- Excessive shadows.
+- Unnecessary decorative animations.
+==================================================
+5. THEME SWITCHER
+==================================================
+Implement fully functional dark and light modes.
+Requirements:
+- Default theme: Dark.
+- Accessible sun/moon toggle.
+- Persist user preference using localStorage.
+- Restore the selected theme on reload.
+- Prevent incorrect-theme flashing during loading.
+- Update browser theme-colour metadata.
+- Apply the theme to every website component.
+- Ensure modals, forms and menus match the theme.
+Use CSS variables or a consistent token system.
+Avoid duplicating entire components for each theme.
+==================================================
+6. ANIMATED BACKGROUND
+==================================================
+Implement a subtle animated background inspired
+by the supplied Stitch design.
+Preferred elements:
+- Architectural grid pattern.
+- Slow-moving radial accent lighting.
+- Minimal floating geometric details.
+- Gentle gradient movement where appropriate.
+Requirements:
+- Use CSS-based animations where practical.
+- Avoid heavy canvas or WebGL libraries.
+- Avoid distracting visual movement.
+- Keep text fully readable.
+- Do not intercept pointer interactions.
+- Disable or simplify expensive effects on mobile.
+- Respect prefers-reduced-motion.
+- Ensure animations do not cause layout shifts.
+The animation should enhance the premium visual
+identity without compromising performance.
+==================================================
+7. CUSTOM CURSOR
+==================================================
+Implement a refined desktop custom cursor effect.
+Use:
+- A small blue accent.
+- A subtle following ring.
+- Gentle hover expansion over interactive elements.
+Requirements:
+- Enable only on devices with a fine pointer
+  and hover capability.
+- Disable on mobile and touchscreen devices.
+- Disable under prefers-reduced-motion.
+- Keep normal text selection functional.
+- Preserve native cursor behavior and usability.
+- Do not obstruct buttons, links or form fields.
+- Use pointer-events: none.
+- Avoid unnecessary React re-renders.
+- Clean up event listeners on unmount.
+Use requestAnimationFrame if required.
+The custom cursor should feel responsive,
+lightweight and professional.
+==================================================
+8. HEADER AND NAVIGATION
+==================================================
+Implement a responsive sticky header.
+Brand:
+AL monogram and Anuj Lingwal wordmark.
+Navigation:
+- Home
+- Work
+- Services
+- Pricing
+- About
+- Contact
+Include:
+- Theme toggle.
+- Get a Free Quote CTA.
+- Active section highlighting.
+- Smooth anchor navigation.
+- Subtle header transition when scrolling.
+Mobile:
+- Accessible hamburger menu.
+- Animated open and close states.
+- Close after selecting a navigation item.
+- Escape key support.
+- Appropriate focus management.
+- Prevent background scrolling when necessary.
+All navigation links must work.
+==================================================
+9. HERO SECTION
+==================================================
+Implement the hero from the supplied design.
+Availability:
+"Available for freelance projects"
+Headline:
+"I Build Websites That Work for Your Business."
+Supporting description:
+"I'm Anuj Lingwal, a freelance web designer and
+developer helping businesses across India establish
+a professional online presence with fast, modern
+and affordable websites."
+Primary CTA:
+Get a Free Quote
+Secondary CTA:
+Explore My Work
+Additional message:
+Professional websites starting at ₹1,499.
+Display premium desktop and mobile project previews
+using actual screenshots supplied by me.
+Create subtle entrance animations.
+Do not include my portrait in the hero section.
+The main visual must load efficiently and must not
+cause significant layout shifts.
+==================================================
+10. PORTFOLIO PROJECTS
+==================================================
+Create a separate structured project data file.
+Include the following three projects.
+----------------------------------
+PROJECT 1: THE PAHADI BREW
+----------------------------------
+Name: The Pahadi Brew
+Category: Cafe & Restaurant
+Project type: Concept Project
+Live URL:
+https://the-pahadi-brew.ai.studio/
+Description:
+A modern cafe website inspired by Himalayan
+hospitality and artisan coffee culture.
+Designed to showcase menu offerings, create a
+professional online presence and facilitate
+customer enquiries.
+Key features:
+- Interactive digital menu.
+- Responsive website design.
+- Photo gallery.
+- Customer enquiry integration.
+- Performance-focused development.
+Reported PageSpeed scores:
+- Mobile performance: 93
+- Desktop performance: 100
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
+----------------------------------
+PROJECT 2: IRON DISTRICT
+----------------------------------
+Name: IRON DISTRICT
+Category: Gym & Fitness
+Project type: Concept Project
+Live URL:
+https://iron-district-ddn.ai.studio/
+Description:
+A bold and modern fitness website designed to
+showcase training programs, membership packages
+and free-trial enquiries.
+Key features:
+- Membership pricing plans.
+- Training program showcases.
+- Responsive design.
+- Free-trial enquiry system.
+- Performance optimization.
+Reported PageSpeed scores:
+- Mobile performance: 95
+- Other categories: 90+
+Do not fabricate an exact desktop score or any
+other unconfirmed metric.
+----------------------------------
+PROJECT 3: THE HIMALAYAN HIDEAWAY
+----------------------------------
+Name: The Himalayan Hideaway
+Category: Hospitality & Tourism
+Project type: Concept Project
+Live URL:
+https://the-himalayan-hideaway.netlify.app/
+Description:
+A premium hospitality website inspired by
+Uttarakhand's natural beauty and tranquillity.
+Designed to help homestays showcase accommodation,
+communicate room details and generate direct
+booking enquiries.
+Key features:
+- Room showcases.
+- Stay cost estimation.
+- Booking enquiry system.
+- Interactive gallery.
+- Mobile-responsive design.
+Reported PageSpeed scores:
+- Mobile performance: 96
+- Desktop performance: 99
+- SEO: 100
+----------------------------------
+PROJECT PRESENTATION
+----------------------------------
+Each project must contain:
+- Actual supplied screenshot.
+- Project name.
+- Industry.
+- Concept Project label.
+- Description.
+- Key features.
+- Compact PageSpeed score indicators.
+- View Live Website button.
+Open external live websites in a new tab using
+appropriate security attributes.
+Do not use fictional custom domain names.
+Do not redirect project buttons to the contact
+section instead of the actual project.
+Use responsive browser-style screenshot frames.
+If a screenshot has not been supplied, use a
+clearly identified replaceable placeholder.
+Never generate an image and present it as an
+actual screenshot of my project.
+Explain that performance scores represent
+previous PageSpeed measurements and can vary.
+Do not imply that these websites were developed
+for paying clients.
+==================================================
+11. SERVICES
+==================================================
+Implement exactly these seven services.
+1. BUSINESS WEBSITE DEVELOPMENT
+Professional and responsive websites designed
+around business requirements and customer needs.
+2. LANDING PAGE DEVELOPMENT
+Focused landing pages for services, campaigns,
+products and promotions.
+3. WEBSITE REDESIGN
+Modernize existing websites with improved design,
+usability and responsive layouts.
+4. WEBSITE PERFORMANCE OPTIMIZATION
+Improve loading speed, image optimization and
+technical website performance.
+5. WEBSITE MAINTENANCE
+Provide agreed content updates, basic technical
+assistance and functionality checks.
+6. UI/UX DESIGN
+Design professional, intuitive and visually
+consistent website interfaces.
+7. PORTFOLIO WEBSITE DEVELOPMENT
+Create personal websites for professionals,
+freelancers, creators and entrepreneurs.
+Use consistent Lucide icons.
+Include a service enquiry CTA that automatically
+selects the relevant service in the contact form.
+Do not include services I have not requested.
+==================================================
+12. WHY WORK WITH ME
+==================================================
+Create a concise business-focused section.
+Benefits:
+- Affordable and transparent pricing.
+- Responsive mobile-first websites.
+- Performance-focused development.
+- Direct communication with the developer.
+- Personalized website design.
+- Clear project scope and revision policy.
+Do not promise guaranteed sales, Google rankings,
+customer conversions or business growth.
+Do not include fabricated testimonials,
+professional experience or client statistics.
+==================================================
+13. PRICING PACKAGES
+==================================================
+Create a separate configurable pricing data file.
+Display all prices in Indian rupees.
+----------------------------------
+STARTER — Starting at ₹1,499
+----------------------------------
+Features:
+- Single-page website.
+- Up to five standard content sections.
+- Mobile-responsive design.
+- Client's WhatsApp integration if requested.
+- Google Maps link.
+- Basic technical SEO.
+- One revision.
+Estimated delivery:
+2–3 working days.
+----------------------------------
+BUSINESS — Starting at ₹2,999
+----------------------------------
+Features:
+- Up to five standard pages.
+- Customized website design.
+- Enquiry form integration.
+- Interactive image gallery.
+- Mobile-responsive design.
+- Technical SEO setup.
+- Two revisions.
+Estimated delivery:
+3–5 working days.
+Label this package:
+"Recommended"
+Never label it "Most Popular".
+----------------------------------
+PROFESSIONAL — Starting at ₹4,999
+----------------------------------
+Features:
+- Up to eight standard pages.
+- Premium customized design.
+- Restrained custom animations.
+- Basic interactive functionality.
+- Website performance optimization.
+- Technical SEO setup.
+- Three revisions.
+- 30-day bug-fix support.
+Estimated delivery:
+5–7 working days.
+----------------------------------
+PRICING CONDITIONS
+----------------------------------
+Clearly display:
+"Introductory starting prices. Final quotations
+depend on project scope and requirements."
+"Domain registration, paid hosting, third-party
+subscriptions and advanced functionality are
+quoted separately."
+"Development timelines begin after requirements,
+necessary content and advance payment are received."
+Standard packages do not automatically include:
+- Complex databases.
+- Real-time booking engines.
+- E-commerce functionality.
+- Payment gateways.
+- User authentication.
+- Advanced backend integrations.
+- Unlimited revisions.
+- Lifetime maintenance.
+Each pricing button must:
+1. Select the associated pricing package.
+2. Scroll to the enquiry form.
+3. Populate the selected package field.
+4. Make the selected package visible.
+Do not implement online payment processing.
+==================================================
+14. WEBSITE MAINTENANCE
+==================================================
+Add a smaller maintenance service panel.
+Starting at ₹499/month.
+Possible inclusions:
+- Minor agreed content updates.
+- Basic website functionality checks.
+- Technical assistance within agreed scope.
+Clearly explain that:
+- Maintenance scope is agreed separately.
+- Major design changes are not included.
+- Advanced development is quoted separately.
+- Third-party expenses are excluded.
+Do not promise unlimited changes, guaranteed
+uptime or 24/7 technical support.
+==================================================
+15. PROJECT WORKFLOW
+==================================================
+Implement the existing four-step timeline.
+01 — Discuss Requirements
+Understand business goals, requirements, available
+content and expected website functionality.
+02 — Design & Development
+Create and develop the website based on the
+approved project scope.
+03 — Review & Revisions
+Share a website preview and complete the
+agreed number of revisions.
+04 — Launch & Handover
+Deploy the approved website and provide relevant
+source code and handover instructions as agreed.
+PAYMENT POLICY:
+- 50% advance before development begins.
+- Remaining 50% after client approval and before
+  final handover.
+Additional requirements and revisions outside
+the agreed scope may incur additional charges.
+==================================================
+16. ABOUT ME
+==================================================
+Implement a professional editorial two-column
+section matching the supplied design.
+Use my actual uploaded photograph.
+Do not use a generated person or stock portrait.
+Image requirements:
+- Professional 4:5 portrait crop.
+- Preserve my actual facial appearance.
+- Do not distort facial features.
+- Responsive image sizing.
+- Optimized WebP or AVIF format.
+- Explicit image width and height.
+- Lazy loading.
+- Descriptive alt text.
+If my photograph is unavailable, display a
+replaceable neutral placeholder.
+Heading:
+"Hi, I'm Anuj."
+Title:
+Freelance Web Designer & Developer
+About content:
+"I'm an MCA graduate and independent web designer
+and developer based in Dehradun, Uttarakhand.
+With a background in computer science and web
+development, I focus on creating modern,
+responsive and affordable websites that meet
+real business requirements.
+My goal is to help businesses across India
+establish a professional online presence without
+unnecessary complexity or excessive costs."
+Include:
+- MCA Graduate.
+- Dehradun, Uttarakhand, India.
+- Working with businesses across India.
+- Available for freelance projects.
+Social links:
+LinkedIn:
+https://www.linkedin.com/in/anuj-lingwal-x1010/
+GitHub:
+https://github.com/xAnujx34
+Include a Get in Touch CTA.
+Do not add:
+- Resume download.
+- Fake professional experience.
+- Unverified certifications.
+- Phone number.
+- WhatsApp.
+- Instagram.
+==================================================
+17. FAQ
+==================================================
+Create an accessible accordion containing these
+questions with clear, concise answers.
+Q: How much does a website cost?
+A: Website development starts at ₹1,499.
+Final pricing depends on scope and functionality.
+Q: How long does development take?
+A: Standard projects typically take 2–7 working
+days after requirements, content and advance
+payment are received.
+Q: Do I need to purchase a domain?
+A: A custom domain is optional, but recommended
+for businesses wanting a branded website address.
+Q: Is hosting included?
+A: Free hosting may be available for suitable
+projects. Paid hosting and domain registration
+are quoted separately.
+Q: Will my website work on mobile devices?
+A: All packages include responsive website design.
+Q: How many revisions are included?
+A: Starter includes one, Business includes two,
+and Professional includes three agreed revisions.
+Q: How does payment work?
+A: A 50% advance is required before development,
+with the remaining amount due after approval
+and before final handover.
+Q: Can I request updates after launch?
+A: Yes. Individual updates and maintenance plans
+are available depending on the requirements.
+Q: Do you work with businesses outside Uttarakhand?
+A: Yes. I work remotely with businesses across India.
+Q: How can I contact you?
+A: Through my email address or the website
+project enquiry form.
+Implement proper keyboard controls and
+aria-expanded attributes.
+==================================================
+18. CONTACT SECTION
+==================================================
+Heading:
+"Let's Build Something Great."
+Supporting text:
+"Have a business idea or need a better website?
+Tell me about your project and let's discuss
+how I can help."
+Display my actual email:
+anujlingwal1234@outlook.com
+Include a direct email link:
+mailto:anujlingwal1234@outlook.com
+Include a Copy Email Address button with
+accessible clipboard feedback.
+Show LinkedIn and GitHub profile links.
+Do not show my phone number or WhatsApp.
+==================================================
+19. REAL PROJECT ENQUIRY FORM
+==================================================
+IMPORTANT:
+The original Stitch export includes a fake form
+submission success message without sending data.
+Remove that behavior completely.
+Implement real Netlify Forms integration.
+FORM FIELDS:
+1. Full name — required.
+2. Business name — optional.
+3. Email address — required.
+4. Business category — optional.
+5. Required service — required.
+6. Preferred pricing package — optional.
+7. Estimated budget — optional.
+8. Project requirements — required.
+9. Consent checkbox — required.
+Business category options:
+- Cafe & Restaurant
+- Gym & Fitness
+- Hospitality & Tourism
+- Retail & Local Business
+- Professional Services
+- Personal Portfolio
+- Startup
+- Other
+Service options:
+- Business Website Development
+- Landing Page Development
+- Website Redesign
+- Performance Optimization
+- Website Maintenance
+- UI/UX Design
+- Portfolio Website Development
+- Not Sure Yet
+Package options:
+- Starter — ₹1,499 onwards
+- Business — ₹2,999 onwards
+- Professional — ₹4,999 onwards
+- Custom Quote
+- Not Sure Yet
+Budget options:
+- Below ₹2,000
+- ₹2,000–₹5,000
+- ₹5,000–₹10,000
+- ₹10,000+
+- Not Sure Yet
+Consent text:
+"I agree to be contacted by email regarding
+my project enquiry."
+Do not request visitor phone numbers.
+----------------------------------
+NETLIFY FORMS IMPLEMENTATION
+----------------------------------
+Use the form name:
+project-enquiry
+Because this is a React/Vite website, create
+a static HTML form blueprint that Netlify can
+detect during production deployment.
+Prefer a hidden form inside the root index.html
+or a dedicated static HTML file copied into dist.
+Include:
+- name="project-enquiry"
+- method="POST"
+- data-netlify="true"
+- netlify-honeypot="bot-field"
+- Hidden form-name field
+- Hidden bot-field honeypot
+- All submitted field names
+Use these consistent field names:
+name
+business
+email
+business-category
+service
+package
+budget
+message
+consent
+bot-field
+form-name
+The React form and static HTML form blueprint
+must use matching names.
+Submit using a URL-encoded POST request to an
+appropriate Netlify Forms endpoint on the same
+origin, following the current Netlify guidance.
+Use:
+Content-Type: application/x-www-form-urlencoded
+Include form-name in the request body.
+Include the honeypot field in the submitted data.
+Check the actual response before displaying
+submission success.
+Do not treat an ordinary SPA fallback response
+or development-server response as proof that a
+real form submission was received.
+----------------------------------
+VALIDATION
+----------------------------------
+- Validate required fields.
+- Validate email format.
+- Trim unnecessary whitespace.
+- Validate allowed dropdown values.
+- Limit unreasonable input lengths.
+- Provide accessible inline errors.
+- Prevent accidental duplicate submissions.
+- Preserve form values if submission fails.
+----------------------------------
+SUBMISSION STATES
+----------------------------------
+Submitting:
+"Sending your enquiry..."
+Successful submission:
+"Thank you! Your project enquiry has been submitted."
+Failure:
+"Your enquiry could not be submitted. Please try
+again or contact me directly by email."
+Do not claim that an email notification has been
+delivered just because Netlify accepts a form.
+In local development or AI Studio preview,
+clearly explain that live form submission requires
+the Netlify deployment.
+Add an email fallback for visitors who prefer
+to contact me directly.
+The email fallback may generate a prefilled
+subject and message using mailto.
+Do not pretend that opening an email client
+automatically sends an email.
+----------------------------------
+PRIVACY
+----------------------------------
+Use enquiry information only to respond to
+potential clients and discuss their projects.
+Explain that submitted enquiries are processed
+and stored through Netlify Forms.
+Do not collect unnecessary personal information.
+Do not store enquiry data in localStorage.
+Do not expose private API keys, credentials or
+email service passwords.
+Provide a concise privacy notice accessible
+from the contact form and footer.
+==================================================
+20. FOOTER
+==================================================
+Include:
+- AL monogram.
+- Anuj Lingwal.
+- Freelance Web Designer & Developer.
+- Short brand description.
+- Navigation links.
+- Service links.
+- Email.
+- LinkedIn.
+- GitHub.
+- Privacy notice.
+- Dynamic copyright year.
+Footer text:
+"Designed & Developed by Anuj Lingwal."
+Do not display:
+- Phone number.
+- WhatsApp.
+- Instagram.
+- Fictional addresses.
+- Fake company registration information.
+==================================================
+21. SEO
+==================================================
+Configure proper technical SEO.
+Page title:
+Anuj Lingwal | Freelance Web Designer & Developer
+in India
+Meta description:
+Anuj Lingwal is a freelance web designer and
+developer based in Dehradun, India. Get modern,
+responsive and affordable business websites
+starting at ₹1,499.
+Preferred canonical URL:
+https://anujlingwal.netlify.app/
+Make the site URL configurable because the
+requested subdomain may not be available.
+Include:
+- Valid title and meta description.
+- HTML language attribute.
+- Mobile viewport.
+- Canonical URL.
+- Open Graph title.
+- Open Graph description.
+- Open Graph image.
+- Twitter Card metadata.
+- AL-branded favicon.
+- Valid robots.txt.
+- Valid sitemap.xml.
+Create an appropriate social preview image
+using my actual branding.
+Use accurate Person and Service JSON-LD
+structured data.
+Include my real LinkedIn and GitHub profile
+URLs in relevant structured data.
+Do not fabricate:
+- Business ratings.
+- Reviews.
+- Office addresses.
+- Awards.
+- Customer counts.
+- Guaranteed Google rankings.
+IMPORTANT:
+Production search engine indexing must be enabled.
+Do not accidentally add:
+- noindex meta tags.
+- nofollow restrictions.
+- X-Robots-Tag: noindex.
+- robots.txt Disallow: /.
+Generate robots.txt and sitemap.xml as actual
+static files served correctly by Netlify.
+Do not allow SPA routing to return index.html
+for these files.
+Use semantic HTML and descriptive anchor text.
+Ensure the main portfolio content is
+search-engine accessible.
+==================================================
+22. PERFORMANCE OPTIMIZATION
+==================================================
+Target Lighthouse/PageSpeed results above 90
+in all four categories where practical.
+Do not fabricate performance results.
+Optimize:
+IMAGES
+- Use actual supplied project screenshots.
+- Convert appropriate assets to WebP or AVIF.
+- Generate responsive image sizes.
+- Avoid serving oversized desktop screenshots
+  to mobile devices.
+- Lazy-load below-the-fold images.
+- Prioritize the actual LCP image or content.
+- Specify image dimensions.
+- Prevent cumulative layout shifts.
+JAVASCRIPT
+- Remove unused imports.
+- Minimize dependencies.
+- Avoid unnecessary re-renders.
+- Avoid heavy animation libraries.
+- Clean up event listeners.
+- Use code splitting where beneficial.
+CSS
+- Compile Tailwind CSS.
+- Remove unnecessary styles.
+- Prefer transform and opacity animations.
+- Avoid expensive blur effects.
+- Minimize layout-triggering animations.
+FONTS
+- Load only necessary font weights.
+- Use WOFF2 where available.
+- Use font-display: swap.
+- Preload only essential resources.
+CORE WEB VITALS TARGETS
+- LCP: 2.5 seconds or less.
+- CLS: 0.1 or less.
+- INP: 200 milliseconds or less.
+Do not remove necessary functionality merely
+to improve a synthetic performance score.
+==================================================
+23. ACCESSIBILITY
+==================================================
+Follow WCAG 2.2 AA practices where applicable.
+Implement:
+- Semantic HTML.
+- Logical heading hierarchy.
+- Descriptive alt text.
+- Accessible form labels.
+- Clear validation messages.
+- Visible keyboard focus.
+- Skip-to-content link.
+- Accessible navigation.
+- Appropriate button and link semantics.
+- Adequate contrast in both themes.
+- Reduced-motion support.
+- Screen-reader-friendly submission states.
+Do not rely on colour alone to indicate status.
+The custom cursor must not interfere with
+keyboard navigation or assistive technology.
+==================================================
+24. RESPONSIVE DESIGN
+==================================================
+Combine the supplied desktop and mobile Stitch
+designs into one responsive website.
+Test these viewport widths:
+- 320px
+- 375px
+- 390px
+- 768px
+- 1024px
+- 1440px
+- 1920px
+Ensure:
+- No horizontal overflow.
+- No overlapping content.
+- Responsive navigation.
+- Properly scaled website previews.
+- Responsive pricing cards.
+- Readable performance indicators.
+- Comfortable touch targets.
+- Mobile-friendly forms.
+- Balanced About Me portrait.
+- Correct dark/light theme behavior.
+Disable custom cursor effects on touch devices.
+Simplify background animations on low-powered
+and mobile devices.
+==================================================
+25. PROJECT ARCHITECTURE
+==================================================
+Use a clean, maintainable project structure.
+Suggested structure:
+src/
+  components/
+    Header.tsx
+    Hero.tsx
+    ThemeToggle.tsx
+    AnimatedBackground.tsx
+    CustomCursor.tsx
+    Projects.tsx
+    ProjectCard.tsx
+    PerformanceScore.tsx
+    Services.tsx
+    Pricing.tsx
+    Maintenance.tsx
+    Workflow.tsx
+    About.tsx
+    FAQ.tsx
+    Contact.tsx
+    EnquiryForm.tsx
+    Footer.tsx
+  data/
+    projects.ts
+    services.ts
+    pricing.ts
+    faq.ts
+  config/
+    site.ts
+  hooks/
+    useTheme.ts
+    useReducedMotion.ts
+  styles/
+    globals.css
+  App.tsx
+  main.tsx
+public/
+  images/
+    projects/
+    portrait/
+    branding/
+  favicon.svg
+  robots.txt
+  sitemap.xml
+index.html
+netlify.toml
+package.json
+README.md
+The exact architecture may be adjusted if
+necessary for maintainability.
+CENTRAL CONFIGURATION:
+Store editable information in site.ts:
+- Personal name.
+- Professional title.
+- Location.
+- Qualification.
+- Email.
+- LinkedIn URL.
+- GitHub URL.
+- Site URL.
+- Availability status.
+- Tagline.
+- Theme defaults.
+Keep services, project data and pricing separate
+from UI components.
+Avoid hardcoding duplicate business information
+throughout the website.
+==================================================
+26. NETLIFY DEPLOYMENT
+==================================================
+Prepare the project for GitHub-based deployment
+on Netlify.
+Required build command:
+npm run build
+Publish directory:
+dist
+Create a valid netlify.toml.
+Include:
+- Production build configuration.
+- Appropriate caching for versioned assets.
+- Basic security headers.
+- SPA fallback routing only if required.
+Do not cache index.html excessively.
+Do not configure restrictive headers that break
+fonts, images, form submissions or navigation.
+Ensure the static Netlify form blueprint survives
+the production build and is present in dist.
+Ensure robots.txt and sitemap.xml are present
+in the production output.
+The project must not require any paid service
+or secret API key to build.
+Document the exact manual Netlify steps required
+to enable form detection and email notifications.
+==================================================
+27. README DOCUMENTATION
+==================================================
+Create a complete README.md containing:
+- Project overview.
+- Technology stack.
+- Installation instructions.
+- Local development instructions.
+- Production build instructions.
+- Project structure.
+- How to update personal details.
+- How to replace project screenshots.
+- How to replace my portrait.
+- How to update pricing packages.
+- How to modify services.
+- How to update project URLs.
+- How to change the website address.
+- How to deploy using GitHub and Netlify.
+- How to enable Netlify Forms.
+- How to configure email notifications.
+- How to verify a live form submission.
+- How to test accessibility and performance.
+- Known limitations.
+For email notifications, specify:
+anujlingwal1234@outlook.com
+Explain that configuring this email recipient
+inside the Netlify dashboard is a manual
+deployment step.
+==================================================
+28. TESTING AND QUALITY ASSURANCE
+==================================================
+Before considering the project complete:
+1. Run the TypeScript checks.
+2. Run the production build.
+3. Fix all compilation errors.
+4. Check browser console errors.
+5. Test all navigation links.
+6. Verify all project URLs.
+7. Test pricing package selection.
+8. Test service selection.
+9. Test dark and light modes.
+10. Verify theme persistence.
+11. Test mobile navigation.
+12. Test FAQ accordions.
+13. Test form validation.
+14. Test submission failure handling.
+15. Verify email links.
+16. Verify copy email functionality.
+17. Test custom cursor behavior.
+18. Test reduced-motion behavior.
+19. Check mobile responsiveness.
+20. Verify SEO metadata.
+21. Verify generated robots.txt and sitemap.xml.
+22. Verify the static Netlify form definition.
+If an action cannot be tested in the current
+environment, explicitly report that limitation.
+Do not claim that Netlify Forms or email
+notifications work until verified on the
+actual deployed website.
+==================================================
+29. FINAL REQUIREMENTS
+==================================================
+Deliver a complete, working, production-ready
+portfolio website based on the upgraded
+Google Stitch design.
+The website must feel:
+- Premium.
+- Professional.
+- Personal.
+- Trustworthy.
+- Modern.
+- Fast.
+- Accessible.
+- Affordable.
+- Business-focused.
+Prioritize client acquisition over unnecessary
+technical demonstrations.
+All visible buttons and interactive elements
+must have a meaningful function.
+Do not fabricate personal information,
+testimonials, experience, performance results
+or completed client projects.
+At completion, summarize:
+- Implemented features.
+- Important design improvements.
+- Project architecture.
+- Production build status.
+- Deployment instructions.
+- Manual Netlify configuration requirements.
+- Any functionality that remains unverified.
+ You can hotlink images from the html

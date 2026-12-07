@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anuj Lingwal — Freelance Web Designer &amp; Developer (Light Mode)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b5e58f63e49f9872===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#080D18',
+        'secondary-bg': '#111827',
+        'electric-blue': '#3B82F6',
+        'off-white': '#F8FAFC',
+        'muted-grey': '#94A3B8',
+        'surface': '#080D18',
+        'on-surface': '#F8FAFC',
+        'surface-container': '#111827',
+        'on-surface-container': '#F8FAFC',
+        'surface-container-high': '#161F33',
+        'on-surface-container-high': '#F8FAFC',
+        'surface-variant': '#1E293B',
+        'on-surface-variant': '#94A3B8',
+        'primary': '#3B82F6',
+        'on-primary': '#080D18',
+        'primary-container': '#002E6A',
+        'on-primary-container': '#D8E2FF',
+        'outline': '#1E293B',
+        'outline-strong': '#334155',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#0F172A',
+        'light-surface-container-high': '#F1F5F9',
+        'light-on-surface-container-high': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-outline': '#E2E8F0',
+        'light-outline-strong': '#CBD5E1',
+        'light-success': '#15803D',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'dark-surface': '#080D18',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container': '#111827',
+        'dark-on-surface-container': '#F8FAFC',
+        'dark-surface-container-high': '#161F33',
+        'dark-on-surface-container-high': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#3B82F6',
+        'dark-on-primary': '#080D18',
+        'dark-primary-container': '#002E6A',
+        'dark-on-primary-container': '#D8E2FF',
+        'dark-outline': '#1E293B',
+        'dark-outline-strong': '#334155',
+        'dark-success': '#22C55E',
+        'dark-on-success': '#052E16',
+        'dark-error': '#EF4444',
+        'dark-on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-mobile': '64px',
+        'section-desktop': '96px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    html:not(.dark) .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+    }
+    @keyframes subtleSweep {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.75; }
+      50% { transform: translate3d(-24px, 16px, 0); opacity: 1; }
+    }
+    .hero-accent-light {
+      background: radial-gradient(620px circle at 74% 30%, rgba(59, 130, 246, 0.13), transparent 70%);
+      animation: subtleSweep 14s ease-in-out infinite;
+    }
+    html:not(.dark) .hero-accent-light {
+      background: radial-gradient(620px circle at 74% 30%, rgba(37, 99, 235, 0.09), transparent 70%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-accent-light { animation: none; }
+    }
+    .custom-cursor-dot,
+    .custom-cursor-ring {
+      display: none;
+      pointer-events: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      border-radius: 9999px;
+      transform: translate(-50%, -50%);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .custom-cursor-dot {
+        display: block;
+        width: 7px;
+        height: 7px;
+        background-color: #2563EB;
+        opacity: 0;
+        transition: opacity 150ms ease-out, transform 150ms ease-out;
+      }
+      .custom-cursor-ring {
+        display: block;
+        width: 28px;
+        height: 28px;
+        border: 1.5px solid rgba(37, 99, 235, 0.55);
+        opacity: 0;
+        transition: opacity 150ms ease-out, width 180ms ease-out, height 180ms ease-out, border-color 180ms ease-out;
+      }
+      .custom-cursor-ring.is-active {
+        width: 40px;
+        height: 40px;
+        border-color: #2563EB;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary dark:selection:bg-dark-primary selection:text-light-on-primary dark:selection:text-dark-on-primary">
+  <div id="cursorDot" class="custom-cursor-dot" aria-hidden="true"></div>
+  <div id="cursorRing" class="custom-cursor-ring" aria-hidden="true"></div>
+
+  <div class="min-h-screen flex flex-col bg-light-surface dark:bg-dark-surface bg-grid-pattern">
+
+    <!-- 4. HEADER AND NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-light-surface dark:bg-dark-surface border-b border-light-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm">
+          <div class="w-10 h-10 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong flex items-center justify-center">
+            <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary" data-design-text-token="title-lg">AL</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface leading-none" data-design-text-token="title-md">Anuj Lingwal</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Freelance Web Designer &amp; Developer</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+          <a href="#home" class="nav-link font-body text-body-sm font-semibold text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary py-1 transition-colors duration-state-change">Home</a>
+          <a href="#work" class="nav-link font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-1 transition-colors duration-state-change">Work</a>
+          <a href="#services" class="nav-link font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-1 transition-colors duration-state-change">Services</a>
+          <a href="#pricing" class="nav-link font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-1 transition-colors duration-state-change">Pricing</a>
+          <a href="#about" class="nav-link font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-1 transition-colors duration-state-change">About</a>
+          <a href="#contact" class="nav-link font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-1 transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="themeToggleDesktop" type="button" aria-label="Toggle color theme" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary transition-colors duration-state-change">
+            <span id="themeIconDesktop" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg" class="text-label-lg">Get a Free Quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 5. HERO SECTION -->
+      <section id="home" class="relative overflow-hidden border-b border-light-outline dark:border-dark-outline">
+        <div class="hero-accent-light absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop relative grid grid-cols-12 gap-gutter-2xl items-center">
+          <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong">
+              <span class="w-2 h-2 rounded-full bg-light-success dark:bg-dark-success" aria-hidden="true"></span>
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Available for freelance projects</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              I Build Websites That Work for Your Business.
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              I’m Anuj Lingwal, a freelance web designer and developer helping businesses across India establish a professional online presence with fast, modern and affordable websites.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg">Get a Free Quote</span>
+              </a>
+
+              <a href="#work" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-strong dark:border-dark-outline-strong font-label hover:border-light-primary dark:hover:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg">Explore My Work</span>
+              </a>
+            </div>
+
+            <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline dark:border-dark-outline w-full">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg" aria-hidden="true">payments</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="body-md">
+                Professional websites starting at <strong class="font-headline text-title-md text-light-primary dark:text-dark-primary">₹1,499</strong>
+              </span>
+            </div>
+          </div>
+
+          <!-- Multi-Project Desktop & Mobile Mockup Composition -->
+          <div class="col-span-6 relative pb-12 pr-8">
+            <div class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong rounded-lg overflow-hidden">
+              <div class="px-gutter-md py-3 bg-light-surface-container-high dark:bg-dark-surface-container-high border-b border-light-outline dark:border-dark-outline flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span>
+                </div>
+                <div class="px-3 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-label-sm font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  the-pahadi-brew.netlify.app
+                </div>
+                <span class="font-label text-label-sm text-light-success dark:text-dark-success tabular-nums">100 SEO</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxpYZTee555-rVIYV5HjUwBvhOSHgds4j5TdQZrh-f2pANFYmLcu_uzNij_PS8qWzRXYRcRptrhTM5uhDE6Dt2028Bw9GlgR4TJdr1k9SFez3ITCDx4f7b1EEFe_w2mstVsbySKI-b4n59ilJ3TCcrSy3MtTMCRGjgA5uAAazEj1Oeu95N7jne5SU2rdaGflltZkVJjN7Tzz-ahr9SpUm-C3iLBe2VfM98h9-OQ2SrtkuyW2JX7TEYVaZqGvU" alt="The Pahadi Brew desktop concept preview" class="w-full h-72 object-cover" data-stitch-original-src="d2b82421c0aeba32===../../images/project_pahadi_brew.jpg">
+              <div class="p-gutter-md bg-light-surface-container dark:bg-dark-surface-container border-t border-light-outline dark:border-dark-outline grid grid-cols-2 gap-gutter-sm pr-40">
+                <div class="p-2.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex items-center gap-2.5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNhiFNHk2Vl4k4aNqbvIjczIsBGC5xZJDRsp-t5GVOXqX3wyt8XxmekS5bjp3Kn_4dPz1Loj0HPK3xnFQPkxn-xF1mEKwgKzh8P2CiwPkd67_0xhOxMH3f5Ozazk_kq1wDD25pgkfOkynh7okCvcmsDVbj3sNN8HSceGTINChZr-uBpz1i7OPuCTSrpKUI7-K1vrlcromMP7ADZOeaM_A4eXetz-ajfvVNnXZyjw_WrqHhmt1Vup5kS8fDPv6x8w" alt="IRON DISTRICT preview" class="w-10 h-10 object-cover rounded-sm shrink-0" data-stitch-original-src="7656369d8b36e16a===../../images/project_iron_district.jpg">
+                  <div class="flex flex-col">
+                    <span class="font-headline text-label-md text-light-on-surface dark:text-dark-on-surface font-semibold">IRON DISTRICT</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Mobile 95</span>
+                  </div>
+                </div>
+                <div class="p-2.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex items-center gap-2.5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvW_hxF_Uu3TQypEgsKkNJinDKf3H7dLT0uyxytgmnnJ_FMJmrJF2ai5n364e6nJKQuWyAKHgk2vaMVLUKCvRrs23cZS282LGV2uPgcyRrNJyq_nqv8Qz-KTK8KlEl_KtyztuYvwuifwzRY6boInj_WI6XuJegkJmM5sHzdqBvFZIYneEQ4dm4Ki5DpzlBdgLiYzvUxOeju25q6L5zqQVuYM-sNf67xvu3xWcDop86shsiotjZl-44gp_DWlFvLb5q2Ky2" alt="The Himalayan Hideaway preview" class="w-10 h-10 object-cover rounded-sm shrink-0" data-stitch-original-src="21c0ed3d3b9f2ac2===../../images/project_himalayan_hideaway.jpg">
+                  <div class="flex flex-col">
+                    <span class="font-headline text-label-md text-light-on-surface dark:text-dark-on-surface font-semibold">Hideaway</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Mobile 96</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute bottom-0 right-0 w-44 bg-light-surface dark:bg-dark-surface border-2 border-light-outline-strong dark:border-dark-outline-strong rounded-xl overflow-hidden">
+              <div class="px-3 py-2 bg-light-surface-container-high dark:bg-dark-surface-container-high border-b border-light-outline dark:border-dark-outline flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-success dark:text-dark-success tabular-nums">96 Mobile</span>
+                <span class="w-6 h-1 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvW_hxF_Uu3TQypEgsKkNJinDKf3H7dLT0uyxytgmnnJ_FMJmrJF2ai5n364e6nJKQuWyAKHgk2vaMVLUKCvRrs23cZS282LGV2uPgcyRrNJyq_nqv8Qz-KTK8KlEl_KtyztuYvwuifwzRY6boInj_WI6XuJegkJmM5sHzdqBvFZIYneEQ4dm4Ki5DpzlBdgLiYzvUxOeju25q6L5zqQVuYM-sNf67xvu3xWcDop86shsiotjZl-44gp_DWlFvLb5q2Ky2" alt="The Himalayan Hideaway mobile preview" class="w-full h-32 object-cover" data-stitch-original-src="21c0ed3d3b9f2ac2===../../images/project_himalayan_hideaway.jpg">
+              <div class="p-3 bg-light-surface-container dark:bg-dark-surface-container flex flex-col gap-0.5">
+                <span class="font-headline text-body-sm text-light-on-surface dark:text-dark-on-surface font-semibold">The Himalayan Hideaway</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Stay estimator &amp; booking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SELECTED WORK -->
+      <section id="work" class="border-b border-light-outline dark:border-dark-outline">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop flex flex-col gap-gutter-2xl">
+          <div class="flex items-end justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-md text-light-primary dark:text-dark-primary">SELECTED WORK</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Selected Work</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Explore my website concepts designed for real-world business requirements across different industries.
+              </p>
+            </div>
+            <div class="px-4 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Measured PageSpeed Results</span>
+            </div>
+          </div>
+
+          <!-- Project 1 -->
+          <article class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-lg overflow-hidden grid grid-cols-12 items-stretch">
+            <div class="col-span-7 bg-light-surface dark:bg-dark-surface border-r border-light-outline dark:border-dark-outline flex flex-col">
+              <div class="px-gutter-md py-3 bg-light-surface-container-high dark:bg-dark-surface-container-high border-b border-light-outline dark:border-dark-outline flex items-center justify-between">
+                <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">the-pahadi-brew.netlify.app</span>
+                <span class="font-label text-label-sm text-light-on-primary-container dark:text-dark-on-primary-container">Concept Project</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxpYZTee555-rVIYV5HjUwBvhOSHgds4j5TdQZrh-f2pANFYmLcu_uzNij_PS8qWzRXYRcRptrhTM5uhDE6Dt2028Bw9GlgR4TJdr1k9SFez3ITCDx4f7b1EEFe_w2mstVsbySKI-b4n59ilJ3TCcrSy3MtTMCRGjgA5uAAazEj1Oeu95N7jne5SU2rdaGflltZkVJjN7Tzz-ahr9SpUm-C3iLBe2VfM98h9-OQ2SrtkuyW2JX7TEYVaZqGvU" alt="The Pahadi Brew website preview" class="w-full h-96 object-cover" data-stitch-original-src="d2b82421c0aeba32===../../images/project_pahadi_brew.jpg">
+            </div>
+            <div class="col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Cafe &amp; Restaurant</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Concept Project</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">The Pahadi Brew</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">A warm, modern cafe website featuring an interactive digital menu, photo gallery and customer enquiries.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Interactive digital menu</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Photo gallery &amp; atmosphere showcase</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Direct customer enquiries</span></li>
+                </ul>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="p-3 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Measured PageSpeed Results</span>
+                  <div class="grid grid-cols-5 gap-2">
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Mob</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">93</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Desk</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">100</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">A11y</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">100</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Best</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">100</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">SEO</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">100</span></div>
+                  </div>
+                </div>
+                <a href="https://the-pahadi-brew.netlify.app/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 transition-opacity">
+                  <span data-design-text-token="label-lg" class="text-label-lg">View Live Website</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-lg overflow-hidden grid grid-cols-12 items-stretch">
+            <div class="col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Gym &amp; Fitness</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Concept Project</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">IRON DISTRICT</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">A bold fitness website designed to showcase membership plans, training programs and free-trial enquiries.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Membership plan comparison</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Training program breakdowns</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Free-trial pass enquiries</span></li>
+                </ul>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="p-3 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Measured PageSpeed Results</span>
+                  <div class="grid grid-cols-2 gap-3">
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Mobile Performance</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">95</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Other Categories</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">90+</span></div>
+                  </div>
+                </div>
+                <a href="https://iron-district-ddn.netlify.app" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 transition-opacity">
+                  <span data-design-text-token="label-lg" class="text-label-lg">View Live Website</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+            <div class="col-span-7 bg-light-surface dark:bg-dark-surface border-l border-light-outline dark:border-dark-outline flex flex-col">
+              <div class="px-gutter-md py-3 bg-light-surface-container-high dark:bg-dark-surface-container-high border-b border-light-outline dark:border-dark-outline flex items-center justify-between">
+                <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">iron-district-ddn.netlify.app</span>
+                <span class="font-label text-label-sm text-light-on-primary-container dark:text-dark-on-primary-container">Concept Project</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNhiFNHk2Vl4k4aNqbvIjczIsBGC5xZJDRsp-t5GVOXqX3wyt8XxmekS5bjp3Kn_4dPz1Loj0HPK3xnFQPkxn-xF1mEKwgKzh8P2CiwPkd67_0xhOxMH3f5Ozazk_kq1wDD25pgkfOkynh7okCvcmsDVbj3sNN8HSceGTINChZr-uBpz1i7OPuCTSrpKUI7-K1vrlcromMP7ADZOeaM_A4eXetz-ajfvVNnXZyjw_WrqHhmt1Vup5kS8fDPv6x8w" alt="IRON DISTRICT gym website preview" class="w-full h-96 object-cover" data-stitch-original-src="7656369d8b36e16a===../../images/project_iron_district.jpg">
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-lg overflow-hidden grid grid-cols-12 items-stretch">
+            <div class="col-span-7 bg-light-surface dark:bg-dark-surface border-r border-light-outline dark:border-dark-outline flex flex-col">
+              <div class="px-gutter-md py-3 bg-light-surface-container-high dark:bg-dark-surface-container-high border-b border-light-outline dark:border-dark-outline flex items-center justify-between">
+                <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span><span class="w-2.5 h-2.5 rounded-full bg-light-outline-strong dark:bg-dark-outline-strong"></span></div>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">the-himalayan-hideaway.netlify.app</span>
+                <span class="font-label text-label-sm text-light-on-primary-container dark:text-dark-on-primary-container">Concept Project</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvW_hxF_Uu3TQypEgsKkNJinDKf3H7dLT0uyxytgmnnJ_FMJmrJF2ai5n364e6nJKQuWyAKHgk2vaMVLUKCvRrs23cZS282LGV2uPgcyRrNJyq_nqv8Qz-KTK8KlEl_KtyztuYvwuifwzRY6boInj_WI6XuJegkJmM5sHzdqBvFZIYneEQ4dm4Ki5DpzlBdgLiYzvUxOeju25q6L5zqQVuYM-sNf67xvu3xWcDop86shsiotjZl-44gp_DWlFvLb5q2Ky2" alt="The Himalayan Hideaway homestay website preview" class="w-full h-96 object-cover" data-stitch-original-src="21c0ed3d3b9f2ac2===../../images/project_himalayan_hideaway.jpg">
+            </div>
+            <div class="col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Hospitality &amp; Tourism</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Concept Project</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">The Himalayan Hideaway</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">A premium mountain homestay website featuring room showcases, stay cost estimation and direct booking enquiries.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Room &amp; mountain-view showcases</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Stay cost estimation calculator</span></li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check_circle</span><span>Direct booking enquiries</span></li>
+                </ul>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="p-3 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Measured PageSpeed Results</span>
+                  <div class="grid grid-cols-3 gap-3">
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Mobile</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">96</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Desktop</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">99</span></div>
+                    <div><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">SEO</span><span class="font-label text-title-md text-light-success dark:text-dark-success tabular-nums font-bold">100</span></div>
+                  </div>
+                </div>
+                <a href="https://the-himalayan-hideaway.netlify.app/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 transition-opacity">
+                  <span data-design-text-token="label-lg" class="text-label-lg">View Live Website</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. SERVICES (7 SERVICES) -->
+      <section id="services" class="border-b border-light-outline dark:border-dark-outline">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop grid grid-cols-12 gap-gutter-2xl items-start">
+          <div class="col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary dark:text-dark-primary">SERVICES</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">What I Can Build for You</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Focused web design and development services explained in plain language for small and medium-sized businesses.</p>
+          </div>
+          <div class="col-span-8 flex flex-col divide-y divide-light-outline dark:divide-dark-outline border border-light-outline dark:border-dark-outline rounded-lg bg-light-surface-container dark:bg-dark-surface-container">
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">storefront</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Business Website Development</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Professional websites tailored to business needs, services and customer enquiries.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">ads_click</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Landing Page Development</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Focused landing pages for products, services, campaigns and promotions.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">refresh</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Redesign</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Modernize outdated websites with improved layouts, visual identity and mobile experiences.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">speed</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Performance Optimization</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Improve website loading speed, usability and technical performance.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">build</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Maintenance</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Keep websites updated, functional and professionally maintained.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">design_services</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">UI/UX Design</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Create thoughtful, visually appealing and intuitive website interfaces.</p></div></div>
+            <div class="p-gutter-lg flex items-start gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg mt-0.5" aria-hidden="true">person_pin</span><div class="flex flex-col gap-1"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Portfolio Website Development</h3><p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Personal websites for professionals, creators, freelancers and entrepreneurs.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. WHY WORK WITH ME -->
+      <section class="border-b border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop grid grid-cols-12 gap-gutter-2xl items-start">
+          <div class="col-span-5 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary dark:text-dark-primary">WHY WORK WITH ME</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Direct, Honest Work Built Around Your Goals</h2>
+          </div>
+          <div class="col-span-7 grid grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg">
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Affordable and transparent pricing</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Clear starting rates designed for Indian small businesses.</p></div>
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Mobile-first design</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Legible, tap-friendly layouts for smartphone visitors.</p></div>
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Performance-focused development</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Lightweight code tuned for fast page loads.</p></div>
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Direct communication with the developer</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Work one-on-one with the person building your site.</p></div>
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Clearly defined project scope</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Agreed deliverables and timelines before work begins.</p></div>
+            <div class="border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md flex flex-col gap-1"><h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Personalized business-focused solutions</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tailored to your specific customers rather than generic templates.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. PRICING -->
+      <section id="pricing" class="border-b border-light-outline dark:border-dark-outline">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop flex flex-col gap-gutter-2xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span class="font-label text-label-md text-light-primary dark:text-dark-primary">PRICING</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Transparent Starting Packages</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Introductory starting prices. Final quotations depend on project requirements.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">STARTER</span><span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Starting at</span><span class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹1,499</span><span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Estimated delivery: 2–3 working days</span></div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline dark:border-dark-outline">
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Single-page website</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Up to five content sections</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Responsive design</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Client’s WhatsApp integration if required</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Google Maps link</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Basic technical SEO</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>One revision</span></li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full px-gutter-lg py-3 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-strong dark:border-dark-outline-strong hover:border-light-primary dark:hover:border-dark-primary font-label transition-colors"><span data-design-text-token="label-lg" class="text-label-lg">Get Started</span></a>
+            </article>
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs"><div class="flex items-center justify-between"><span class="font-label text-label-md text-light-primary dark:text-dark-primary">BUSINESS</span><span class="px-2.5 py-0.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">Recommended</span></div><span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Starting at</span><span class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹2,999</span><span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Estimated delivery: 3–5 working days</span></div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-strong dark:border-dark-outline-strong">
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Up to five standard pages</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Customized website design</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Enquiry form</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Interactive gallery</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Responsive design</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Technical SEO setup</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Two revisions</span></li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 transition-opacity"><span data-design-text-token="label-lg" class="text-label-lg">Get Started</span></a>
+            </article>
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">PROFESSIONAL</span><span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Starting at</span><span class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹4,999</span><span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Estimated delivery: 5–7 working days</span></div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline dark:border-dark-outline">
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Up to eight standard pages</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Premium customized design</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Restrained custom animations</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Basic interactive features</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Performance optimization</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Technical SEO setup</span></li>
+                  <li class="flex items-start gap-gutter-sm text-body-sm text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md shrink-0" aria-hidden="true">check</span><span>Three revisions &amp; 30-day bug-fix support</span></li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full px-gutter-lg py-3 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-strong dark:border-dark-outline-strong hover:border-light-primary dark:hover:border-dark-primary font-label transition-colors"><span data-design-text-token="label-lg" class="text-label-lg">Get Started</span></a>
+            </article>
+          </div>
+          <div class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-1"><div class="flex items-center gap-gutter-md"><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Maintenance</h3><span class="px-3 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm tabular-nums">Starting at ₹499/month</span></div><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Includes minor agreed content updates, basic functionality checks, and technical assistance within agreed scope.</p></div>
+            <a href="#contact" class="shrink-0 px-gutter-lg py-2.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-strong dark:border-dark-outline-strong hover:border-light-primary dark:hover:border-dark-primary font-label text-label-md text-light-on-surface dark:text-dark-on-surface transition-colors">Enquire</a>
+          </div>
+          <p class="text-center font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-3xl mx-auto">Domain registration, paid hosting, third-party subscriptions and advanced functionality are quoted separately.</p>
+        </div>
+      </section>
+
+      <!-- 10. WORK PROCESS -->
+      <section class="border-b border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop flex flex-col gap-gutter-2xl">
+          <div class="flex items-end justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl"><span class="font-label text-label-md text-light-primary dark:text-dark-primary">WORK PROCESS</span><h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Four Clear Steps from Idea to Launch</h2></div>
+            <div class="px-4 py-2.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong"><span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Payment Policy: <strong>50% advance</strong> before development • <strong>50% after approval</strong> before final handover</span></div>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-lg">
+            <div class="p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md"><span class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">01</span><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Discuss Requirements</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Understand the client’s business, objectives, content and website requirements.</p></div>
+            <div class="p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md"><span class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">02</span><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Design &amp; Development</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Create a suitable design and develop the website according to the agreed project scope.</p></div>
+            <div class="p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md"><span class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">03</span><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Review &amp; Revisions</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Present the website preview and implement agreed revisions.</p></div>
+            <div class="p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md"><span class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">04</span><h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Launch &amp; Handover</h3><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Deploy the approved website and provide the necessary handover information.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. ABOUT ME -->
+      <section id="about" class="border-b border-light-outline dark:border-dark-outline">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop grid grid-cols-12 gap-gutter-2xl items-center">
+          <div class="col-span-5"><div class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong rounded-lg p-3"><img src="https://lh3.googleusercontent.com/aida/ALJJyrC4pyxIoVqhT69P4P1v61sBaOX1DJy_mmjpqOydciC0Nzlu_tqagUsTkHZIdFkQzET80DLBzzCudNwPf70sqcOapcAB93916arxTXJ_JRe17c4pEvmQQhMFmCf9bNst5g1lPSJ0kdXB-Fz3SGV58IFhBCLLlmJSm0EaqwNbkPTZFdfm3BVKNNgwi5wjEh5zWbJW6RVQ2KMJD7tmphWxezyn3kjuCMpKd-MdHlHVMLH64z-5gTCDW3MFgg" alt="Anuj Lingwal — Freelance Web Designer &amp; Developer" class="w-full aspect-square object-cover object-top rounded-md" data-stitch-original-src="8a75bda91052a3cf===../../uploads/me_new2-3bfccf.jpg"></div></div>
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-1"><span class="font-label text-label-md text-light-primary dark:text-dark-primary">ABOUT ME</span><h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Hi, I’m Anuj.</h2><span class="font-headline text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Freelance Web Designer &amp; Developer</span></div>
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">I’m an MCA graduate and independent web designer and developer based in Dehradun, Uttarakhand. I combine my computer science background with modern web design and development practices to create fast, responsive and affordable websites. My goal is to help businesses across India build a professional digital presence without unnecessary complexity or excessive costs.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+              <div class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">school</span><span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Master of Computer Applications</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">location_on</span><span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Based in Dehradun, Uttarakhand</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">public</span><span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Working with businesses across India</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-light-success dark:text-dark-success text-title-md" aria-hidden="true">check_circle</span><span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Available for freelance projects</span></div>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#contact" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity">Get in Touch</a>
+              <a href="../../uploads/anuj_lingwal_resume-9acaa5.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-gutter-md py-3 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors"><span>View Resume</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span></a>
+              <a href="https://www.linkedin.com/in/anuj-lingwal-x1010/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-gutter-md py-3 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors"><span>LinkedIn</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span></a>
+              <a href="https://github.com/xAnujx34" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-gutter-md py-3 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors"><span>GitHub</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. FAQ -->
+      <section class="border-b border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+        <div class="max-w-4xl mx-auto px-page-margin-desktop py-section-desktop flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm"><span class="font-label text-label-md text-light-primary dark:text-dark-primary">FAQ</span><h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Frequently Asked Questions</h2></div>
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details name="faq-desktop-light" open class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How much does a website cost?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Introductory packages start at ₹1,499 for Starter, ₹2,999 for Business, and ₹4,999 for Professional. Final quotations depend on your specific requirements.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How long does website development take?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Starter sites take 2–3 working days, Business sites take 3–5 working days, and Professional sites take 5–7 working days. Timelines begin after requirements, content, and advance payment are received.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Do I need to purchase a domain?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">A custom domain is optional but strongly recommended for established businesses. Domain registration is billed separately in your name.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Is hosting included?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">I help deploy to reliable static hosting where appropriate, or guide you with paid hosting if needed. Paid hosting is quoted separately.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Will my website work on mobile devices?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Yes. Every website is built mobile-first and tested across smartphone and desktop screen sizes.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How many revisions are included?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Starter includes 1 revision, Business includes 2 revisions, and Professional includes 3 revisions within the agreed scope.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How does the payment process work?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">50% advance payment before development starts, and 50% after your approval and before final handover.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Can I request website updates after launch?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Yes, via the monthly Website Maintenance plan (starting at ₹499/month) or occasional updates as needed.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Do you work with businesses outside Uttarakhand?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Yes, I work remotely with small and medium-sized businesses across India.</div></details>
+            <details name="faq-desktop-light" class="group bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-md"><summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 cursor-pointer list-none rounded-md"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How can I contact you?</span><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span></summary><div class="px-gutter-lg pb-4 pt-2 border-t border-light-outline dark:border-dark-outline text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Send an enquiry via the form below or email anujlingwal1234@outlook.com.</div></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. CONTACT -->
+      <section id="contact">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop py-section-desktop grid grid-cols-12 gap-gutter-2xl items-start">
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md text-light-primary dark:text-dark-primary">CONTACT</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Let’s Build Something Great.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Have a business idea or need a better website? Tell me about your project and let’s discuss how I can help.</p>
+            <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+              <a href="mailto:anujlingwal1234@outlook.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-primary dark:hover:border-dark-primary rounded-md p-gutter-md flex items-center justify-between transition-colors"><div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg" aria-hidden="true">mail</span><div class="flex flex-col"><span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Email</span><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">anujlingwal1234@outlook.com</span></div></div><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span></a>
+              <a href="https://www.linkedin.com/in/anuj-lingwal-x1010/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-primary dark:hover:border-dark-primary rounded-md p-gutter-md flex items-center justify-between transition-colors"><div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-lg" aria-hidden="true">work</span><div class="flex flex-col"><span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">LinkedIn</span><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">linkedin.com/in/anuj-lingwal-x1010</span></div></div><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span></a>
+              <a href="https://github.com/xAnujx34" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-primary dark:hover:border-dark-primary rounded-md p-gutter-md flex items-center justify-between transition-colors"><div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-light-on-surface dark:text-dark-on-surface text-title-lg" aria-hidden="true">code</span><div class="flex flex-col"><span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">GitHub</span><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">github.com/xAnujx34</span></div></div><span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span></a>
+            </div>
+          </div>
+
+          <div class="col-span-7 bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong rounded-lg p-gutter-xl">
+            <form id="quoteFormDesktopLight" novalidate class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Full name *</span><input type="text" required placeholder="Your full name" class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></label>
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Business name (optional)</span><input type="text" placeholder="Your business name" class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></label>
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Email address *</span><input type="email" required placeholder="you@business.com" class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></label>
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Business category</span><select class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"><option>Cafe / Restaurant</option><option>Gym / Fitness</option><option>Homestay / Hotel</option><option>Local Service / Retail</option><option>Personal / Portfolio</option><option>Other</option></select></label>
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Required service</span><select class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"><option>Business Website Development</option><option>Landing Page Development</option><option>Website Redesign</option><option>Website Performance Optimization</option><option>Website Maintenance</option><option>UI/UX Design</option><option>Portfolio Website Development</option></select></label>
+              <label class="flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Preferred pricing package</span><select class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"><option>Starter (Starting at ₹1,499)</option><option>Business — Recommended (Starting at ₹2,999)</option><option>Professional (Starting at ₹4,999)</option><option>Website Maintenance (Starting at ₹499/month)</option></select></label>
+              <label class="col-span-2 flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Estimated budget</span><select class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"><option>Below ₹2,000</option><option>₹2,000–₹5,000</option><option>₹5,000–₹10,000</option><option>₹10,000+</option><option>Not sure yet</option></select></label>
+              <label class="col-span-2 flex flex-col gap-1.5"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Project requirements *</span><textarea rows="3" required placeholder="Tell me briefly about your business, pages needed, and timeline..." class="w-full rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong px-gutter-md py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></textarea></label>
+              <label class="col-span-2 flex items-start gap-2.5 cursor-pointer"><input type="checkbox" required class="mt-1 rounded border-light-outline-strong dark:border-dark-outline-strong bg-light-surface dark:bg-dark-surface text-light-primary dark:text-dark-primary"><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">I agree to share these details so Anuj Lingwal can reply to my project enquiry by email.</span></label>
+              <div class="col-span-2 flex flex-wrap items-center gap-gutter-md pt-1">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label hover:opacity-90 transition-opacity"><span data-design-text-token="label-lg" class="text-label-lg">Send Project Enquiry</span></button>
+                <a href="mailto:anujlingwal1234@outlook.com" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-strong dark:border-dark-outline-strong font-label hover:border-light-primary dark:hover:border-dark-primary transition-colors"><span data-design-text-token="label-lg" class="text-label-lg">Email Me Directly</span></a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 15. FOOTER -->
+    <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop py-gutter-2xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-4 flex flex-col gap-gutter-sm"><div class="flex items-center gap-gutter-sm"><div class="w-9 h-9 rounded bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong flex items-center justify-center"><span class="font-headline text-title-md text-light-primary dark:text-dark-primary">AL</span></div><span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Anuj Lingwal</span></div><p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Freelance Web Designer &amp; Developer based in Dehradun, Uttarakhand, helping businesses across India build fast, affordable websites.</p></div>
+          <div class="col-span-2 flex flex-col gap-gutter-sm"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Quick Links</span><div class="flex flex-col gap-gutter-xs"><a href="#home" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Home</a><a href="#work" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Work</a><a href="#pricing" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pricing</a><a href="#about" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">About</a><a href="#contact" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Contact</a></div></div>
+          <div class="col-span-3 flex flex-col gap-gutter-sm"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Services</span><div class="flex flex-col gap-gutter-xs"><a href="#services" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Business Website Development</a><a href="#services" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Landing Page Development</a><a href="#services" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Website Redesign</a><a href="#services" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Performance Optimization</a></div></div>
+          <div class="col-span-3 flex flex-col gap-gutter-sm"><span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Connect</span><div class="flex flex-col gap-gutter-xs"><a href="mailto:anujlingwal1234@outlook.com" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">anujlingwal1234@outlook.com</a><a href="https://www.linkedin.com/in/anuj-lingwal-x1010/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">LinkedIn</a><a href="https://github.com/xAnujx34" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GitHub</a><a href="../../uploads/anuj_lingwal_resume-9acaa5.pdf" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-primary dark:text-dark-primary">Resume (PDF)</a></div></div>
+        </div>
+        <div class="pt-gutter-lg border-t border-light-outline dark:border-dark-outline flex items-center justify-between gap-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">© 2026 Anuj Lingwal. Designed &amp; Developed by Anuj Lingwal.</span><span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Privacy: Enquiry details are used solely to respond to your request.</span></div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggleBtn = document.getElementById('themeToggleDesktop');
+      var themeIcon = document.getElementById('themeIconDesktop');
+      function syncThemeIcon() {
+        if (themeIcon) themeIcon.textContent = html.classList.contains('dark') ? 'light_mode' : 'dark_mode';
+      }
+      syncThemeIcon();
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          html.classList.toggle('dark');
+          syncThemeIcon();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

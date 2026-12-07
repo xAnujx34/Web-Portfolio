@@ -1,0 +1,173 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-headline: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --bg-primary: #F8FAFC;
+  --bg-secondary: #FFFFFF;
+  --bg-elevated: #F1F5F9;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --accent-primary: #2563EB;
+  --accent-on: #FFFFFF;
+  --accent-container: #DBEAFE;
+  --accent-on-container: #1E3A8A;
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --success: #15803D;
+  --on-success: #FFFFFF;
+  --error: #DC2626;
+  --on-error: #FFFFFF;
+  --grid-line: rgba(15, 23, 42, 0.045);
+  --radial-accent: rgba(37, 99, 235, 0.09);
+  color-scheme: light;
+}
+
+.dark {
+  --bg-primary: #080D18;
+  --bg-secondary: #111827;
+  --bg-elevated: #161F33;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --accent-primary: #3B82F6;
+  --accent-on: #080D18;
+  --accent-container: #002E6A;
+  --accent-on-container: #D8E2FF;
+  --border-subtle: #1E293B;
+  --border-strong: #334155;
+  --success: #22C55E;
+  --on-success: #052E16;
+  --error: #EF4444;
+  --on-error: #1C1C1C;
+  --grid-line: rgba(148, 163, 184, 0.07);
+  --radial-accent: rgba(59, 130, 246, 0.13);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--accent-primary);
+    color: var(--accent-on);
+  }
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@media (min-width: 768px) {
+  .bg-grid-pattern {
+    background-size: 48px 48px;
+  }
+}
+
+@keyframes subtleSweep {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate3d(-24px, 16px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes subtleEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-accent-light {
+  background: radial-gradient(620px circle at 74% 30%, var(--radial-accent), transparent 70%);
+}
+
+@media (min-width: 768px) {
+  .hero-accent-light {
+    animation: subtleSweep 14s ease-in-out infinite;
+  }
+}
+
+.animate-hero-enter {
+  animation: subtleEnter 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .hero-accent-light,
+  .animate-hero-enter {
+    animation: none !important;
+  }
+}
+
+/* Custom Desktop Cursor (disabled on touch devices & reduced motion) */
+.custom-cursor-dot,
+.custom-cursor-ring {
+  display: none;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  border-radius: 9999px;
+  will-change: transform, opacity;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .custom-cursor-dot {
+    display: block;
+    width: 7px;
+    height: 7px;
+    background-color: var(--accent-primary);
+    opacity: 0;
+    transition: opacity 150ms ease-out;
+  }
+
+  .custom-cursor-ring {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid color-mix(in srgb, var(--accent-primary) 55%, transparent);
+    opacity: 0;
+    transition:
+      opacity 150ms ease-out,
+      width 180ms ease-out,
+      height 180ms ease-out,
+      border-color 180ms ease-out;
+  }
+
+  .custom-cursor-ring.is-active {
+    width: 40px;
+    height: 40px;
+    border-color: var(--accent-primary);
+  }
+}

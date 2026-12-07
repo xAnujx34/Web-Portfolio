@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anuj Lingwal | Freelance Web Designer &amp; Developer in India</title>
+    <meta
+      name="description"
+      content="Anuj Lingwal is a freelance web designer and developer based in Dehradun, India. Get modern, responsive and affordable business websites starting at ₹1,499."
+    />
+    <meta name="theme-color" content="#080D18" />
+    <link rel="canonical" href="https://anujlingwal.netlify.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://anujlingwal.netlify.app/" />
+    <meta property="og:title" content="Anuj Lingwal | Freelance Web Designer &amp; Developer in India" />
+    <meta
+      property="og:description"
+      content="Anuj Lingwal is a freelance web designer and developer based in Dehradun, India. Get modern, responsive and affordable business websites starting at ₹1,499."
+    />
+    <meta property="og:image" content="https://anujlingwal.netlify.app/src/assets/images/og_social_preview_1796627706936.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anuj Lingwal | Freelance Web Designer &amp; Developer in India" />
+    <meta
+      name="twitter:description"
+      content="Anuj Lingwal is a freelance web designer and developer based in Dehradun, India. Get modern, responsive and affordable business websites starting at ₹1,499."
+    />
+    <meta name="twitter:image" content="https://anujlingwal.netlify.app/src/assets/images/og_social_preview_1796627706936.jpg" />
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#080D18' : '#F8FAFC');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Optimized Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Person & Service) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://anujlingwal.netlify.app/#person",
+            "name": "Anuj Lingwal",
+            "jobTitle": "Freelance Web Designer & Developer",
+            "url": "https://anujlingwal.netlify.app/",
+            "email": "mailto:anujlingwal1234@outlook.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dehradun",
+              "addressRegion": "Uttarakhand",
+              "addressCountry": "IN"
+            },
+            "alumniOf": {
+              "@type": "EducationalOrganization",
+              "name": "Master of Computer Applications (MCA)"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/anuj-lingwal-x1010/",
+              "https://github.com/xAnujx34"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://anujlingwal.netlify.app/#service",
+            "name": "Anuj Lingwal — Freelance Web Design & Development",
+            "url": "https://anujlingwal.netlify.app/",
+            "provider": {
+              "@id": "https://anujlingwal.netlify.app/#person"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "India"
+            },
+            "serviceType": [
+              "Business Website Development",
+              "Landing Page Development",
+              "Website Redesign",
+              "Website Maintenance",
+              "UI/UX Design",
+              "Portfolio Website Development"
+            ],
+            "priceRange": "₹1,499 - ₹4,999+"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+
+    <!-- Static Netlify Forms Blueprint (required for Vite/React SPA form detection) -->
+    <form
+      name="project-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="project-enquiry" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="text" name="business" />
+      <input type="email" name="email" />
+      <select name="business-category"></select>
+      <select name="service"></select>
+      <select name="package"></select>
+      <select name="budget"></select>
+      <textarea name="message"></textarea>
+      <input type="checkbox" name="consent" />
+    </form>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
